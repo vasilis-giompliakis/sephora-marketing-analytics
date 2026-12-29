@@ -1,0 +1,7 @@
+raw/
+clean/
+*.zip
+*.parquet
+.ipynb_checkpoints/
+.env
+.venv/
